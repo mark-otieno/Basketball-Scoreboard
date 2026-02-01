@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+}
+
+@font-face {
+    font-family: "MyCustomFont"; /* You can name it whatever you want */
+    src: url("CursedTimerUlil-Aznm.ttf"); /* Make sure the filename matches exactly! */
+}
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    color: #E5E5E5;
+    width: 575px;
+    height: 385px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+.display {
+    width: 155;
+    height: 120;
+    background-color: black;
+    border-radius: 10px;
+    color: #F94F6D;
+    font-family: "MyCustomFont", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70pt;
+
+}
+
+.btns {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    font-family: "MyCustomFont", sans-serif;
+    width: 155px;
+    height: 45px;
+}
+
+.btns-group {
+    font-family: "MyCustomFont", sans-serif;
+    font-size: large;
+    color: #9AABD8;
+    width: 45px;
+    height: 45px;
+    border: 2px solid #9AABD8;
+    background-color: #1B244A;
+    border-radius: 5px;
+}
+
+.btns-group:hover{
+    transform: scale(1.15);
+}
+/*.digit-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+}*/
